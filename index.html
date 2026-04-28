@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kuber - Transporte y Cuidado de Perros</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='10' fill='%23FEF3EB'/%3E%3Cellipse cx='19' cy='23' rx='7' ry='5.5' fill='%23F97316'/%3E%3Cellipse cx='12.5' cy='16.5' rx='2.8' ry='3.2' fill='%23F97316'/%3E%3Cellipse cx='18' cy='14.2' rx='2.5' ry='2.9' fill='%23F97316'/%3E%3Cellipse cx='23.5' cy='14.8' rx='2.5' ry='2.9' fill='%23F97316'/%3E%3Cellipse cx='27' cy='18' rx='2.3' ry='2.8' fill='%23F97316'/%3E%3Cellipse cx='17' cy='22' rx='2.5' ry='1.8' fill='rgba(255%2C255%2C255%2C0.3)'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <div class="loader-paw">🐾</div>
+</div>
+
+<!-- HEADER -->
+<header id="site-header">
+  <a href="#inicio" class="logo">
+    <svg class="logo-svg" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="38" height="38" rx="10" fill="#FEF3EB"/>
+      <ellipse cx="19" cy="23" rx="7" ry="5.5" fill="#F97316"/>
+      <ellipse cx="12.5" cy="16.5" rx="2.8" ry="3.2" fill="#F97316"/>
+      <ellipse cx="18" cy="14.2" rx="2.5" ry="2.9" fill="#F97316"/>
+      <ellipse cx="23.5" cy="14.8" rx="2.5" ry="2.9" fill="#F97316"/>
+      <ellipse cx="27" cy="18" rx="2.3" ry="2.8" fill="#F97316"/>
+      <ellipse cx="17" cy="22" rx="2.5" ry="1.8" fill="rgba(255,255,255,0.3)"/>
+    </svg>
+    <span class="logo-text">Ku<span>ber</span></span>
+  </a>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#como-funciona">¿Cómo funciona?</a>
+    <a href="#valores">Valores</a>
+    <a href="#testimonios">Clientes</a>
+  </nav>
+  <a href="#" class="btn-contact" onclick="openModal(event)">Contáctanos</a>
+</header>
+
+<!-- HERO -->
+<section id="inicio" style="padding: 0;">
+  <div class="hero-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  <div class="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal d1">🐾 Servicio Premium para tu Mascota</div>
+      <h1 class="reveal d2">Tu perro merece el <em>mejor</em> cuidado</h1>
+      <p class="reveal d3">En Kuber nos especializamos en el transporte seguro y el cuidado personalizado de tu mascota. Con cariño, profesionalismo y amor por los animales.</p>
+      <div class="hero-ctas reveal d4">
+        <a href="#" class="btn-primary magnetic" onclick="openModal(event)">
+          Reservar ahora
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#servicios" class="btn-ghost">
+          Ver servicios
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3l5 5-5 5M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats reveal d5">
+        <div class="stat-item">
+          <div class="stat-num" data-target="300" data-suffix="+">+300</div>
+          <div class="stat-label">Mascotas atendidas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">4.9 ⭐</div>
+          <div class="stat-label">Calificación promedio</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="5" data-suffix=" años">5 años</div>
+          <div class="stat-label">De experiencia</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal d3">
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder">
+          <svg width="100" height="100" viewBox="0 0 80 80" fill="none">
+            <ellipse cx="40" cy="50" rx="20" ry="16" fill="#C8A898"/>
+            <ellipse cx="25" cy="31" rx="8" ry="9" fill="#C8A898"/>
+            <ellipse cx="38" cy="26" rx="7" ry="8" fill="#C8A898"/>
+            <ellipse cx="52" cy="28" rx="7" ry="8" fill="#C8A898"/>
+            <ellipse cx="62" cy="37" rx="6.5" ry="8" fill="#C8A898"/>
+          </svg>
+          <p>fotografía de perro<br/>feliz en transporte</p>
+        </div>
+      </div>
+      <div class="hero-float-card">
+        <div class="float-icon">📍</div>
+        <div class="float-text">
+          <strong>Viaje seguro</strong>
+          GPS en tiempo real
+        </div>
+      </div>
+      <div class="hero-float-card2">
+        <div class="float2-num">100%</div>
+        <div class="float2-label">Clientes satisfechos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="servicios">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag reveal">Nuestros servicios</div>
+      <h2 class="section-title reveal d1">Todo lo que tu mascota necesita</h2>
+      <p class="section-sub reveal d2">Ofrecemos una gama completa de servicios pensados para la comodidad y seguridad de tu perro.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal d1">
+        <div class="service-icon">🚗</div>
+        <h3>Transporte puerta a puerta</h3>
+        <p>Llevamos y traemos a tu mascota donde necesites con vehículos preparados, seguros y con GPS activo en todo momento.</p>
+      </div>
+      <div class="service-card reveal d2">
+        <div class="service-icon">🏠</div>
+        <h3>Guardería en casa</h3>
+        <p>Tu perro se queda en un hogar cálido y amoroso mientras vos no podés estar. Nada de jaulas, todo amor.</p>
+      </div>
+      <div class="service-card reveal d3">
+        <div class="service-icon">🦮</div>
+        <h3>Paseos y ejercicio</h3>
+        <p>Paseos diarios personalizados con cuidadores entrenados que garantizan la seguridad y la diversión de tu mascota.</p>
+      </div>
+      <div class="service-card reveal d4">
+        <div class="service-icon">🏥</div>
+        <h3>Traslados al veterinario</h3>
+        <p>Coordinamos traslados a clínicas y veterinarias con puntualidad y trato tranquilo para que tu perro no se estrese.</p>
+      </div>
+      <div class="service-card reveal d5">
+        <div class="service-icon">✂️</div>
+        <h3>Transporte a peluquería</h3>
+        <p>Lo llevamos al grooming y lo traemos impecable. Solo tenés que coordinar el turno, nosotros hacemos el resto.</p>
+      </div>
+      <div class="service-card reveal d6">
+        <div class="service-icon">📱</div>
+        <h3>Actualizaciones en vivo</h3>
+        <p>Recibís fotos y videos durante todo el traslado o estadía. Siempre sabés cómo está tu compañero peludo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="como-funciona">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag reveal">El proceso</div>
+      <h2 class="section-title reveal d1">Simple, rápido y sin complicaciones</h2>
+      <p class="section-sub reveal d2">Reservar con Kuber toma menos de 5 minutos.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-item reveal scale-in d1">
+        <div class="step-num">1</div>
+        <h4>Contanos tu necesidad</h4>
+        <p>Escribinos qué necesitás: traslado, guardería, paseo. Nada de formularios largos.</p>
+      </div>
+      <div class="step-item reveal scale-in d2">
+        <div class="step-num">2</div>
+        <h4>Coordinamos el servicio</h4>
+        <p>Te proponemos horario, cuidador y precio. Confirmás en un clic.</p>
+      </div>
+      <div class="step-item reveal scale-in d3">
+        <div class="step-num">3</div>
+        <h4>Recibimos a tu mascota</h4>
+        <p>Nuestro equipo pasa a buscarlo o lo espera en el punto acordado.</p>
+      </div>
+      <div class="step-item reveal scale-in d4">
+        <div class="step-num">4</div>
+        <h4>Seguimiento en tiempo real</h4>
+        <p>Recibís actualizaciones y fotos hasta que tu perro esté de vuelta en casa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="valores">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag reveal">Lo que nos mueve</div>
+      <h2 class="section-title reveal d1">Nuestros valores</h2>
+      <p class="section-sub reveal d2">No somos solo un servicio de transporte. Somos personas que amamos a los perros tanto como vos.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal from-left d1">
+        <div class="value-accent"></div>
+        <span class="value-icon">🤝</span>
+        <h3>Confianza</h3>
+        <p>Sabemos que dejar a tu mascota es un acto de fe. Por eso operamos con total transparencia: ubicación en vivo, actualizaciones constantes y cuidadores verificados.</p>
+      </div>
+      <div class="value-card reveal from-right d2">
+        <div class="value-accent"></div>
+        <span class="value-icon">❤️</span>
+        <h3>Amor genuino</h3>
+        <p>Tratamos a cada perro como si fuera nuestro. No hay rutinas mecánicas; hay cariño real y atención individual en cada servicio.</p>
+      </div>
+      <div class="value-card reveal from-left d3">
+        <div class="value-accent"></div>
+        <span class="value-icon">🛡️</span>
+        <h3>Seguridad ante todo</h3>
+        <p>Vehículos equipados, cuidadores capacitados y protocolos de emergencia. La integridad de tu mascota es nuestra prioridad número uno.</p>
+      </div>
+      <div class="value-card reveal from-right d4">
+        <div class="value-accent"></div>
+        <span class="value-icon">⭐</span>
+        <h3>Excelencia en el servicio</h3>
+        <p>Nos medimos por la satisfacción de nuestros clientes y sus mascotas. Mejoramos continuamente para superar siempre las expectativas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonios">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag reveal">Opiniones reales</div>
+      <h2 class="section-title reveal d1">Clientes que nos eligen siempre</h2>
+      <p class="section-sub reveal d2">Más de 300 familias ya confían en Kuber para cuidar a sus compañeros peludos.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal d1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Dejé a mi Golden con Kuber por primera vez y me mandaron fotos cada hora. Llegué al aeropuerto tranquilísima sabiendo que Copito estaba en buenas manos.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MG</div>
+          <div>
+            <div class="testi-name">Martina García</div>
+            <div class="testi-pet">Copito · Golden Retriever, 3 años</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">El traslado al veterinario fue impecable. Mi Beagle es muy ansioso y el cuidador lo mantuvo tranquilo todo el camino. No podría pedir más.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RF</div>
+          <div>
+            <div class="testi-name">Rodrigo Fernández</div>
+            <div class="testi-pet">Milo · Beagle, 5 años</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Uso Kuber para los paseos de mis dos Labradores desde hace un año. Puntuales, cariñosos y siempre con buena energía. Los recomiendo 100%.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">LP</div>
+          <div>
+            <div class="testi-name">Laura Pérez</div>
+            <div class="testi-pet">Toro y Luna · Labradores, 2 y 4 años</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="section-inner">
+    <h2 class="reveal">¿Listo para darle lo mejor a tu perro?</h2>
+    <p class="reveal d1">Reservá hoy y descubrí por qué cientos de familias confían en Kuber.</p>
+    <a href="#" class="btn-white reveal d2 magnetic" onclick="openModal(event)">
+      Contáctanos ahora
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-text">Ku<span>ber</span></div>
+        <p>Transporte y cuidado de mascotas con amor, profesionalismo y responsabilidad. Tu perro en las mejores manos.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Transporte</a></li>
+          <li><a href="#servicios">Guardería</a></li>
+          <li><a href="#servicios">Paseos</a></li>
+          <li><a href="#servicios">Veterinario</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <ul>
+          <li><a href="#valores">Valores</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#" onclick="openModal(event)">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="mailto:hola@kuber.com.ar">hola@kuber.com.ar</a></li>
+          <li><a href="tel:+541112345678">+54 11 1234-5678</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kuber. Todos los derechos reservados.</span>
+      <div class="footer-socials">
+        <a href="#" class="social-btn" title="Instagram">📸</a>
+        <a href="#" class="social-btn" title="WhatsApp">💬</a>
+        <a href="#" class="social-btn" title="Facebook">👍</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL CONTACTO -->
+<div class="modal-overlay" id="modal-overlay" onclick="handleOverlayClick(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-form-wrap">
+      <h2>¡Hablemos! 🐾</h2>
+      <p>Contanos sobre tu mascota y te respondemos en menos de 1 hora.</p>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Tu nombre</label>
+            <input id="f-nombre" type="text" placeholder="Ej: Martina" required />
+          </div>
+          <div class="form-group">
+            <label>Teléfono / WhatsApp</label>
+            <input id="f-tel" type="tel" placeholder="+54 11 0000-0000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>¿Qué servicio necesitás?</label>
+          <select id="f-servicio" required>
+            <option value="">Seleccioná un servicio…</option>
+            <option>Transporte puerta a puerta</option>
+            <option>Guardería en casa</option>
+            <option>Paseos y ejercicio</option>
+            <option>Traslado al veterinario</option>
+            <option>Traslado a peluquería</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Contanos sobre tu perro</label>
+          <textarea id="f-perro" placeholder="Raza, edad, y cualquier detalle que nos ayude a cuidarlo mejor…"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Enviar consulta 🐶</button>
+      </form>
+    </div>
+    <div class="success-msg" id="success-msg">
+      <span class="checkmark">✅</span>
+      <h3>¡Consulta enviada!</h3>
+      <p>Te contactamos en menos de una hora.<br/>Tu perro ya tiene un nuevo amigo.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* ── SKILL 1: Page Loader ── */
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('page-loader').classList.add('done');
+      document.querySelectorAll('.hero .reveal').forEach(el => el.classList.add('visible'));
+    }, 600);
+  });
+
+  /* ── SKILL 2: Intersection Observer scroll reveals ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    if (!el.closest('#inicio')) revealObserver.observe(el);
+  });
+
+  /* ── SKILL 3: Header scroll shadow ── */
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  /* ── SKILL 4: Magnetic button effect ── */
+  document.querySelectorAll('.magnetic').forEach(btn => {
+    btn.addEventListener('mousemove', e => {
+      const rect = btn.getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+      btn.style.transform = `translate(${x * 0.18}px, ${y * 0.22}px) translateY(-2px)`;
+    });
+    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+  });
+
+  /* ── SKILL 10: Counter animation ── */
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || '';
+      const prefix = el.dataset.prefix || '';
+      const duration = 1400;
+      const start = performance.now();
+      function tick(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = prefix + Math.round(eased * target) + suffix;
+        if (progress < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+    counterObserver.observe(el);
+  });
+
+  /* ── Modal ── */
+  function openModal(e) {
+    e.preventDefault();
+    document.getElementById('modal-overlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modal-overlay').classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      document.getElementById('success-msg').classList.remove('show');
+      document.getElementById('modal-form-wrap').style.display = '';
+    }, 350);
+  }
+  function handleOverlayClick(e) {
+    if (e.target === document.getElementById('modal-overlay')) closeModal();
+  }
+  function handleSubmit(e) {
+    e.preventDefault();
+    const nombre   = document.getElementById('f-nombre').value.trim();
+    const tel      = document.getElementById('f-tel').value.trim();
+    const servicio = document.getElementById('f-servicio').value;
+    const perro    = document.getElementById('f-perro').value.trim();
+
+    const msg = `¡Hola Kuber! 🐾\n\n*Nombre:* ${nombre}\n*Teléfono:* ${tel}\n*Servicio:* ${servicio}${perro ? `\n*Mi perro:* ${perro}` : ''}`;
+    const url = `https://wa.me/5491112345678?text=${encodeURIComponent(msg)}`;
+
+    document.getElementById('modal-form-wrap').style.display = 'none';
+    document.getElementById('success-msg').classList.add('show');
+    setTimeout(() => window.open(url, '_blank'), 800);
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
